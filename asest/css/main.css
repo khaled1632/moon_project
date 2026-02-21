@@ -23,3 +23,19 @@ a{
     display: flex;
     gap: 24px;
 }
+.eCommerceCards{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    text-align: center;
+    padding: 80px;
+}
+.eCommerceCard{
+    width: calc((100% - 90px ) / 4);
+}
+img{
+    width:100% ;
+}
+h2{
+    margin-top: 23px;
+}
